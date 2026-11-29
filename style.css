@@ -47,9 +47,7 @@ h1 {
   font-size: 2.6rem;
   font-weight: 800;
   letter-spacing: -0.03em;
-  background: linear-gradient(135deg, #0f172a 30%, #6366f1 100%);
   -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
   margin-bottom: 10px;
 }
 
@@ -119,6 +117,27 @@ header p {
   gap: 18px;
   margin-bottom: 32px;
 }
+
+:root {
+  --bg: #fdfbf7;        /* Warmes Papier-Creme statt Standard-Grau */
+  --card: #ffffff;
+  --text: #1c1917;
+  --muted: #57534e;
+  --accent: #d97706;    /* Warmes Amber/Terrakotta statt KI-Lila */
+  --accent-soft: #fef3c7;
+  --border: #e7e5e4;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  background-color: var(--bg);
+  background-image: radial-gradient(#d6d3d1 1px, transparent 1px);
+  background-size: 24px 24px; /* Dezentes Punktraster wie ein Notizbuch */
+  color: var(--text);
+  line-height: 1.6;
+  padding: 40px 20px 80px;
+}
+
 
 .card {
   background: var(--card);
