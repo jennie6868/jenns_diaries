@@ -1,41 +1,78 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jenn’s Diaries – CS & Study Hub</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; background: #fafafa; color: #222; line-height: 1.6; }
-    header { text-align: center; margin-bottom: 40px; }
-    h1 { font-size: 2.2rem; margin-bottom: 8px; }
-    .tag { display: inline-block; background: #e0e7ff; color: #3730a3; padding: 4px 12px; border-radius: 99px; font-size: 0.85rem; font-weight: 600; }
-    .card { background: white; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; margin-bottom: 20px; }
-    .btn { display: inline-block; background: #111; color: white; text-decoration: none; padding: 10px 16px; border-radius: 8px; font-size: 0.9rem; margin-top: 8px; }
-  </style>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <span class="tag">Computer Science & Study Diaries</span>
-    <h1>Jenn’s Diaries</h1>
-    <p>Informatik-Konzepte, Coding-Rätsel & Lernmethoden in 30 Sekunden erklärt – plus kostenlose Cheat Sheets.</p>
-  </header>
+  <div class="container">
+    <header>
+      <span class="badge">✨ Computer Science & Study Hub</span>
+      <h1>Jenn’s Diaries</h1>
+      <p>Bite-sized CS concepts, coding challenges & study methods explained in 30 seconds — plus free cheat sheets.</p>
+      <div class="socials">
+        <a href="https://youtube.com" target="_blank">▶ YouTube</a>
+        <a href="https://tiktok.com" target="_blank">♪ TikTok</a>
+        <a href="https://instagram.com" target="_blank">◎ Instagram</a>
+      </div>
+    </header>
 
-  <section class="card">
-    <h2>Jenn’s Python Diaries</h2>
-    <p>Kurze Erklärvideos zu Programmier-Grundlagen, Python & „Finde den Bug“-Challenges.</p>
-    <a class="btn" href="https://youtube.com" target="_blank">Zu den Videos →</a>
-  </section>
+    <div class="tabs">
+      <button class="tab active" onclick="filterCards('all', this)">All Diaries</button>
+      <button class="tab" onclick="filterCards('cs', this)">💻 CS Diaries</button>
+      <button class="tab" onclick="filterCards('sheets', this)">📄 Cheat Sheets</button>
+      <button class="tab" onclick="filterCards('study', this)">📚 Study Diaries</button>
+    </div>
 
-  <section class="card">
-    <h2>📄 Jenn’s Cheat Sheet Diaries</h2>
-    <p>Kostenlose 1-seitige Spickzettel & Zusammenfassungen zum Download.</p>
-    <a class="btn" href="#">Erstes Cheat Sheet (bald verfügbar)</a>
-  </section>
+    <div class="grid">
+      <div class="card" data-cat="cs">
+        <div>
+          <div class="emoji">💻</div>
+          <h2>Jenn’s CS Diaries</h2>
+          <p>Short explainer videos on Python, algorithms, and “Spot the Bug” coding challenges.</p>
+        </div>
+        <a class="btn" href="https://youtube.com" target="_blank">Watch Videos →</a>
+      </div>
 
-  <section class="card">
-    <h2>Jenn’s Study Method Diaries</h2>
-    <p>Meine Lernmethoden, Klausur-Tipps und Vlogs rund um Schule & Informatik.</p>
-    <a class="btn" href="https://youtube.com" target="_blank">Zur Playlist →</a>
-  </section>
+      <div class="card" data-cat="sheets">
+        <div>
+          <div class="emoji">📄</div>
+          <h2>Jenn’s Cheat Sheet Diaries</h2>
+          <p>Free 1-page coding summaries & quick-reference PDFs for students.</p>
+        </div>
+        <a class="btn" href="#">Browse PDFs (Coming Soon)</a>
+      </div>
+
+      <div class="card" data-cat="study">
+        <div>
+          <div class="emoji">📚</div>
+          <h2>Jenn’s Study Diaries</h2>
+          <p>My favorite study techniques, exam prep tips, and daily student vlogs.</p>
+        </div>
+        <a class="btn" href="https://youtube.com" target="_blank">View Playlist →</a>
+      </div>
+    </div>
+
+    <div class="quiz-box">
+      <h3>🐛 Mini Challenge · Jenn’s Bug Diaries</h3>
+      <p class="quiz-subtitle">What does this Python snippet output?</p>
+      <pre>x = [10, 20, 30]
+print(x[3])</pre>
+      <div class="quiz-options">
+        <button class="quiz-btn" onclick="checkQuiz(false)">30</button>
+        <button class="quiz-btn" onclick="checkQuiz(true)">IndexError</button>
+        <button class="quiz-btn" onclick="checkQuiz(false)">None</button>
+      </div>
+      <div id="quiz-result"></div>
+    </div>
+
+    <footer>Built with HTML, CSS & JS · © 2026 Jenn’s Diaries</footer>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
+
