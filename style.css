@@ -1,12 +1,12 @@
 :root {
-  --bg: #e6f7f5;          /* Zarter Türkis-Hintergrund */
-  --card: #f5fcfb;        /* Helles Eis-Türkis für die Karten */
-  --text: #083336;        /* Tiefes Dunkel-Türkis für Texte */
-  --muted: #2c5e61;       /* Mittel-Türkis für Untertitel */
-  --accent: #0d9488;      /* Kräftiges Haupt-Türkis */
-  --accent-hover: #0f766e;/* Dunkleres Türkis beim Drüberfahren */
-  --accent-soft: #99f6e4; /* Leuchtendes Mint-Türkis für Badges */
-  --border: #99d5cf;      /* Türkise Rahmenlinien */
+  --bg: #ecfeff;          /* Sehr helles, klares Eis-Türkis */
+  --card: #ffffff;        /* Strahlend weiße Karten mit türkisem Schimmer */
+  --text: #0e4a52;        /* Frisches Mittel-Dunkeltürkis für gute Lesbarkeit */
+  --muted: #3b7a82;       /* Sanftes Hell-Petrol für Untertitel */
+  --accent: #06b6d4;      /* Helles, leuchtendes Cyan-Türkis */
+  --accent-hover: #0891b2;/* Etwas kräftigeres Türkis beim Drüberfahren */
+  --accent-soft: #cffafe; /* Zartes Pastell-Türkis für Badges */
+  --border: #a5f3fc;      /* Helle, leuchtende Türkis-Rahmen */
 }
 
 * {
