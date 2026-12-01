@@ -107,7 +107,7 @@ header p {
 .tab.active,
 .tab:hover {
   background: var(--text);
-  color: #fff;
+  color: #001010;
   border-color: var(--text);
 }
 
