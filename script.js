@@ -14,6 +14,6 @@ function checkQuiz(correct) {
     res.textContent = '✅ Correct! Since Python uses 0-based indexing, only indices 0, 1, and 2 exist.';
   } else {
     res.style.color = '#dc2626';
-    res.textContent = '❌ Not quite — remember that lists in Python start at index 0!';
+    res.textContent = '❌ Not quite, remember that lists in Python start at index 0!';
   }
 }
