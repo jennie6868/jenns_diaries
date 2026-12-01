@@ -3,76 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jenn’s Diaries – CS & Study Hub</title>
+  <title>Jennie’s Diaries – CS & Study Hub</title>
   <link href="https://googleapis.com" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="container">
     <header>
-      <span class="badge">✨ Computer Science & Study Hub</span>
-      <h1>Jenn’s Diaries</h1>
+      <span class="badge">Computer Science & Study Hub</span>
+      <h1>Jennie’s Diaries</h1>
       <p>Bite-sized CS concepts, coding challenges & study methods explained in 30 seconds — plus free cheat sheets.</p>
       <div class="socials">
-        <a href="https://youtube.com" target="_blank">▶ YouTube</a>
-        <a href="https://tiktok.com" target="_blank">♪ TikTok</a>
-        <a href="https://instagram.com" target="_blank">◎ Instagram</a>
+        <a href="https://www.youtube.com/@Jennies_diaries" target="_blank">YouTube</a>
+        <a href="https://tiktok.com" target="_blank">TikTok</a>
+        <a href="https://instagram.com" target="_blank">Instagram</a>
       </div>
     </header>
 
     <div class="tabs">
-      <button class="tab active" onclick="filterCards('all', this)">All Diaries</button>
-      <button class="tab" onclick="filterCards('cs', this)">CS Diaries</button>
-      <button class="tab" onclick="filterCards('sheets', this)">Cheat Sheets</button>
-      <button class="tab" onclick="filterCards('study', this)">Study Diaries</button>
+      <button class="tab active">All Diaries</button>
+      <button class="tab">CS Diaries</button>
+      <button class="tab">Cheat Sheets</button>
+      <button class="tab">Study Diaries</button>
     </div>
 
     <div class="grid">
       <div class="card" data-cat="cs">
         <div>
-          <div class="emoji">💻</div>
-          <h2>Jenn’s CS Diaries</h2>
+          <div class="entry-tag">Series 01 · Coding</div>
+          <h2>Jennie’s CS Diaries</h2>
           <p>Short explainer videos on Python, algorithms, and “Spot the Bug” coding challenges.</p>
         </div>
-        <a class="btn" href="https://youtube.com" target="_blank">Watch Videos →</a>
+        <a class="btn" href="https://www.youtube.com/@Jennies_diaries" target="_blank">Watch Videos →</a>
       </div>
 
       <div class="card" data-cat="sheets">
         <div>
-          <div class="emoji">📄</div>
-          <h2>Jenn’s Cheat Sheet Diaries</h2>
+          <div class="entry-tag">Series 02 · Resources</div>
+          <h2>Jennie’s Cheat Sheet Diaries</h2>
           <p>Free 1-page coding summaries & quick-reference PDFs for students.</p>
         </div>
-        <a class="btn" href="#">Browse PDFs (Coming Soon)</a>
+        <a class="btn" href="#">Browse PDFs</a>
       </div>
 
       <div class="card" data-cat="study">
         <div>
-          <div class="emoji">📚</div>
-          <h2>Jenn’s Study Diaries</h2>
+          <div class="entry-tag">Series 03 · Productivity</div>
+          <h2>Jennie’s Study Diaries</h2>
           <p>My favorite study techniques, exam prep tips, and daily student vlogs.</p>
         </div>
-        <a class="btn" href="https://youtube.com" target="_blank">View Playlist →</a>
+        <a class="btn" href="https://www.youtube.com/@Jennies_diaries" target="_blank">View Playlist →</a>
       </div>
     </div>
 
     <div class="quiz-box">
-      <h3>🐛 Mini Challenge · Jenn’s Bug Diaries</h3>
-      <p class="quiz-subtitle">What does this Python snippet output?</p>
+      <div class="entry-tag">Interactive · Bug Diaries</div>
+      <h3>Spot the Output</h3>
+      <p class="quiz-subtitle">What does this Python snippet print?</p>
       <pre>x = [10, 20, 30]
 print(x[3])</pre>
       <div class="quiz-options">
-        <button class="quiz-btn" onclick="checkQuiz(false)">30</button>
-        <button class="quiz-btn" onclick="checkQuiz(true)">IndexError</button>
-        <button class="quiz-btn" onclick="checkQuiz(false)">None</button>
+        <button class="quiz-btn">30</button>
+        <button class="quiz-btn">IndexError</button>
+        <button class="quiz-btn">None</button>
       </div>
       <div id="quiz-result"></div>
     </div>
 
-    <footer>Built with HTML, CSS & JS · © 2026 Jenn’s Diaries</footer>
+    <div class="about-box">
+      <div class="entry-tag">About This Project</div>
+      <h3>Why I Started Jennie’s Diaries</h3>
+      <p class="quiz-subtitle">Hi, I’m Jennie — a high school student passionate about Computer Science. I created this hub to break down tricky coding concepts and share the study systems that actually helped me learn.</p>
+    </div>
+
+    <footer>Built by Jennie · 2026</footer>
   </div>
 
   <script src="script.js"></script>
 </body>
 </html>
+
 
